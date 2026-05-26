@@ -22,3 +22,16 @@ npm run build
 npm run lint
 npm run format
 ```
+
+## Deployment
+
+Deployed frontend: https://async-race-typescript-react.netlify.app/garage
+
+Note: The backend is not deployed with this application.  
+To test full functionality, run the backend locally:
+
+```bash
+npm run server
+Backend URL:
+
+http://localhost:3000
