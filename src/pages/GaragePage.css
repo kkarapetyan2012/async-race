@@ -1,0 +1,199 @@
+.garage-layout {
+  display: grid;
+  gap: 20px;
+}
+
+.garage-panel {
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 16px;
+  box-shadow: 0 8px 22px rgb(0 0 0 / 6%);
+}
+
+.garage-panel__title {
+  margin: 0 0 14px;
+  font-size: 20px;
+}
+
+.garage-form {
+  display: grid;
+  grid-template-columns: 1fr 80px auto;
+  gap: 12px;
+  align-items: center;
+}
+
+.garage-input {
+  min-height: 42px;
+  padding: 0 12px;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+}
+
+.garage-color {
+  width: 80px;
+  height: 42px;
+  padding: 3px;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+}
+
+.garage-button {
+  min-height: 42px;
+  padding: 0 16px;
+  color: #ffffff;
+  background: #222222;
+  border: 0;
+  border-radius: 8px;
+}
+
+.garage-button--secondary {
+  color: #222222;
+  background: #eeeeee;
+}
+
+.garage-button--danger {
+  color: #ffffff;
+  background: #b42318;
+}
+
+.garage-list {
+  display: grid;
+  gap: 14px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.car-card {
+  padding: 16px;
+  background: #fdfdfd;
+  border: 1px solid #dddddd;
+  border-radius: 14px;
+}
+
+.car-card__top {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.car-card__name {
+  margin: 0;
+  font-size: 18px;
+}
+
+.car-card__actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.car-track {
+  position: relative;
+  min-height: 54px;
+  overflow: hidden;
+  border-bottom: 3px dashed #999999;
+}
+
+.car-track__finish {
+  position: absolute;
+  top: 0;
+  right: 18px;
+  font-size: 34px;
+}
+
+.empty-message {
+  margin: 0;
+  padding: 20px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px dashed #cccccc;
+  border-radius: 12px;
+}
+
+.car-track {
+  position: relative;
+  min-height: 64px;
+  overflow: hidden;
+  border-bottom: 3px dashed #999999;
+}
+
+.car-track__car {
+  position: absolute;
+  left: 0;
+  bottom: 4px;
+  transition-property: transform;
+  transition-timing-function: linear;
+}
+
+.car-track__finish {
+  position: absolute;
+  top: 0;
+  right: 18px;
+  font-size: 34px;
+}
+
+.car-card__error {
+  margin: 10px 0 0;
+  color: #b42318;
+  font-weight: 700;
+}
+
+.winner-banner {
+  padding: 18px 20px;
+  color: #ffffff;
+  background: #157347;
+  border-radius: 16px;
+  box-shadow: 0 8px 22px rgb(0 0 0 / 8%);
+}
+
+.winner-banner__title {
+  margin: 0 0 4px;
+  font-size: 22px;
+}
+
+.winner-banner__text {
+  margin: 0;
+}
+
+.car-track {
+  position: relative;
+  min-height: 64px;
+  overflow: hidden;
+  border-bottom: 3px dashed #999999;
+}
+
+.car-track__car {
+  position: absolute;
+  left: 0;
+  bottom: 4px;
+  width: 90px;
+  transition-property: left;
+  transition-timing-function: linear;
+}
+
+.car-track__finish {
+  position: absolute;
+  top: 0;
+  right: 18px;
+  font-size: 34px;
+}
+
+@media (max-width: 600px) {
+  .garage-form {
+    grid-template-columns: 1fr;
+  }
+
+  .garage-color {
+    width: 100%;
+  }
+
+  .car-card__top {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
